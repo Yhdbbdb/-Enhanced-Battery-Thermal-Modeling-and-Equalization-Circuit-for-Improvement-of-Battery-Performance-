@@ -1,0 +1,2 @@
+# -Enhanced-Battery-Thermal-Modeling-and-Equalization-Circuit-for-Improvement-of-Battery-Performance-
+Developed an integrated thermal–electrical BMS model for EV lithium-ion battery packs using MATLAB/Simulink. Addressed cell imbalance and thermal non-uniformity by modeling heat generation and conduction, and implemented passive SOC-based balancing using resistor–MOSFET shunt circuits for safe and efficient operation.
